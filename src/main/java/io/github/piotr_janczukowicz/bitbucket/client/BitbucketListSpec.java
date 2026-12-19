@@ -74,6 +74,8 @@ public final class BitbucketListSpec<T> {
      * @param <W> type of the object
      * @throws NullPointerException if {@code wrapperType}, {@code items} or {@code next} is {@code null}
      */
+    // A page may leave the total out, so the extractor returns null; ToIntFunction cannot express that.
+    @SuppressWarnings("java:S4276")
     public static <T, W> BitbucketListSpec<T> cloud(
             final JsonType<W> wrapperType,
             final Function<W, @Nullable List<T>> items,

@@ -63,9 +63,8 @@ public final class BitbucketApiBase {
             throw new IllegalArgumentException(
                     "api.bitbucket.org is Bitbucket Cloud: it cannot be a Data Center instance");
         }
-        final BitbucketFlavor effective =
-                flavor != null ? flavor : cloudHost ? BitbucketFlavor.CLOUD : BitbucketFlavor.DATA_CENTER;
-        return new BitbucketApiBase(root, effective);
+        final BitbucketFlavor implied = cloudHost ? BitbucketFlavor.CLOUD : BitbucketFlavor.DATA_CENTER;
+        return new BitbucketApiBase(root, flavor == null ? implied : flavor);
     }
 
     /**
