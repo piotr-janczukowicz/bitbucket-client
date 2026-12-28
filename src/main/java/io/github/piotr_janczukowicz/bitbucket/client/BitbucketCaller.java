@@ -39,11 +39,10 @@ public final class BitbucketCaller extends AbstractHttpCaller {
      */
     public static BitbucketCaller of(final BitbucketClient client) {
         requireNonNull(client, "client");
-        final JsonCodec codec =
-                switch (client.flavor()) {
-                    case CLOUD -> BitbucketJsonCodecs.cloud();
-                    case DATA_CENTER -> BitbucketJsonCodecs.dataCenter();
-                };
+        final JsonCodec codec = switch (client.flavor()) {
+            case CLOUD -> BitbucketJsonCodecs.cloud();
+            case DATA_CENTER -> BitbucketJsonCodecs.dataCenter();
+        };
         return new BitbucketCaller(client, codec);
     }
 

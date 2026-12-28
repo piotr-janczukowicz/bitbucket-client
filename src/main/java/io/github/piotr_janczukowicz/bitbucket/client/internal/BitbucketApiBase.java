@@ -83,11 +83,10 @@ public final class BitbucketApiBase {
      */
     URI apiUri() {
         final String path = withoutTrailingSlashes(uri.getRawPath());
-        final String apiPath =
-                switch (flavor) {
-                    case CLOUD -> path.isEmpty() ? CLOUD_VERSION_PATH : path;
-                    case DATA_CENTER -> path.endsWith(DATA_CENTER_REST_PATH) ? path : path + DATA_CENTER_REST_PATH;
-                };
+        final String apiPath = switch (flavor) {
+            case CLOUD -> path.isEmpty() ? CLOUD_VERSION_PATH : path;
+            case DATA_CENTER -> path.endsWith(DATA_CENTER_REST_PATH) ? path : path + DATA_CENTER_REST_PATH;
+        };
         return URI.create(uri.getScheme() + "://" + uri.getRawAuthority() + apiPath + "/");
     }
 
