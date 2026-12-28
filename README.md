@@ -7,6 +7,8 @@ Cloud and Bitbucket Data Center, with Bitbucket's error mapping and pagination b
 ![Java 21](https://img.shields.io/badge/Java-21-orange.svg)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Build](https://github.com/piotr-janczukowicz/bitbucket-client/actions/workflows/main.yml/badge.svg)](https://github.com/piotr-janczukowicz/bitbucket-client/actions/workflows/main.yml)
+[![Codacy Coverage](https://app.codacy.com/project/badge/Coverage/47c3d04641f44b1e950a821bcc4e93d1)](https://app.codacy.com/gh/piotr-janczukowicz/bitbucket-client/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_coverage)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/47c3d04641f44b1e950a821bcc4e93d1)](https://app.codacy.com/gh/piotr-janczukowicz/bitbucket-client/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
 ## Why this library
 
